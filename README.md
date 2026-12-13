@@ -115,7 +115,6 @@
 ---
 
 ## 📈 Goals for 2026
-- 🏆 Complete and demo my **Smart BMS final year project**.
 - 🔧 Develop scalable and **efficient hardware-software systems**.
 - 🌍 Contribute to **open-source projects** and grow my professional network.
 
